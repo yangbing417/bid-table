@@ -17,31 +17,31 @@ END:VTIMEZONE
 X-PUBLISHED-TTL:PT1H
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 BEGIN:VEVENT
-UID:22e16b819e6c7e3cc4d95ef9d232ca0e@bid-table
+UID:52bda2f5b30d5920b4aa60647ab2abf4@bid-table
 SEQUENCE:0
-DTSTAMP:20261128T060139Z
-DTSTART;TZID=Asia/Shanghai:20261210T093000
-DTEND;TZID=Asia/Shanghai:20261210T103000
-SUMMARY:开标 - 室外配套工程施工
-DESCRIPTION:项目部：208\n招标人：江南大学\n最高投标限价：1373.40 万元\n投标保证金：50.00 万元\n保证金形式：现金、银行保函\n保证金截止：投标截止时间前\n状态：已解析\n答疑：（1次答疑）
+DTSTAMP:20261219T005631Z
+DTSTART;TZID=Asia/Shanghai:20261229T093000
+DTEND;TZID=Asia/Shanghai:20261229T103000
+SUMMARY:开标 - 白鲸航线常州制造基地厂房建设项目
+DESCRIPTION:项目部：210\n招标人：\n最高投标限价：6800.00 万元\n投标保证金：50.00 万元\n保证金形式：银行转账、银行保函\n保证金截止：投标截止时间前\n状态：已解析
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:开标提醒（明天）：室外配套工程施工
+DESCRIPTION:开标提醒（明天）：白鲸航线常州制造基地厂房建设项目
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a4633d773fa2047d8221bf93367e3dc3@bid-table
+UID:2271171d610daf83d022414f6cfdf7d5@bid-table
 SEQUENCE:0
-DTSTAMP:20261128T060139Z
-DTSTART;TZID=Asia/Shanghai:20261211T093000
-DTEND;TZID=Asia/Shanghai:20261211T103000
-SUMMARY:开标 - 滨创·智慧创新港建筑工程
-DESCRIPTION:项目部：\n招标人：常州上朔科技服务有限公司\n最高投标限价：43921.00 万元\n投标保证金：50.00 万元\n保证金形式：银行转账、银行保函\n保证金截止：投标截止时间前\n状态：已解析
+DTSTAMP:20261219T005631Z
+DTSTART;TZID=Asia/Shanghai:20261225T090000
+DTEND;TZID=Asia/Shanghai:20261225T100000
+SUMMARY:开标 - 九号科技（发动机、齿轮箱、整车台架性能及可靠性实验室项目）
+DESCRIPTION:项目部：218\n招标人：赛格威科技有限公司\n最高投标限价：\n投标保证金：5.00 万元\n保证金形式：银行转账\n保证金截止：投标截止时间前\n状态：已解析
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:开标提醒（明天）：滨创·智慧创新港建筑工程
+DESCRIPTION:开标提醒（明天）：九号科技（发动机、齿轮箱、整车台架性能及可靠性实验室项目）
 END:VALARM
 END:VEVENT
 END:VCALENDAR
